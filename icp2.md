@@ -21,3 +21,9 @@ Steps to follow:
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_HDFSOutput.PNG)
 
 5. Visualizing files using HUE in browser
+WordCount Output:
+![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_HUEWordCountOutput.PNG)
+NumberCountOutput:
+![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_HUENumberCountOutput.PNG)
+Character Frequency Output:
+https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_HUEOutput.PNG
