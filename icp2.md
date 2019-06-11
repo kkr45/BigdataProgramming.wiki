@@ -26,4 +26,4 @@ WordCount Output:
 NumberCountOutput:
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_HUENumberCountOutput.PNG)
 Character Frequency Output:
-https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_HUEOutput.PNG
+![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_HUEOutput.PNG)
