@@ -12,12 +12,12 @@ Steps to follow:
 
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_NumberCount.PNG)
 
-3. Then we need to export the jar files from Eclipse to local and we need to copy the relevant text input files to HDFS
+3. Then we need to export the jar file using export from Eclipse to local and we need to copy the required text input files to HDFS
 
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_Export.PNG)
 
-4. After successful execution of map and reduce jobs, output files are created in the relevant directories in HDFS.
+4. After execution of map and reduce jobs, output file is created in the relevant directory in HDFS.
 
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP2/ICP2_HDFSOutput.PNG)
 
-5. Viewing the input and output files in the HUE file browser
+5. Visualizing files using HUE in browser
