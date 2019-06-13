@@ -8,21 +8,20 @@ Advanced Map Reduce algorithms:
 *  Java programs by the names Map.java, Reduce.java and MatrixMultiplication1.java
 
 * Map.java
-![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_Map.PNG)
-
+![](https://github.com/kkr45/BigdataProgramming/blob/master/Icp3/Map.png)
 Reduce.java
-![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_Reduce.PNG)
+![](https://github.com/kkr45/BigdataProgramming/blob/master/Icp3/reduce.png)
 
 MatrixMultiplication1.java
-![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_Code.PNG)
+![](https://github.com/kkr45/BigdataProgramming/blob/master/Icp3/matrix-mul.png)
 
 * Create input file of form name,i,j,aij--->where aij corresponds to value at i,j.
-![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_HDFSOutput.PNG)
-
-*  Hue can be used foe visulaization of data
+![](https://github.com/kkr45/BigdataProgramming/tree/master/Icp3)
+*  Hue can be used foe visulaization of data.
 
 Input file:
-![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_input.PNG)
-
+![](https://github.com/kkr45/BigdataProgramming/blob/master/Icp3/input.png)
 Output file:
-![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_output.PNG)
+![](https://github.com/kkr45/BigdataProgramming/blob/master/Icp3/output.png)
+Conclusion:
+* Complex algorithm is understood and intution about further complex algorithms is gained by understanding the algorithm.
