@@ -1,18 +1,13 @@
-Welcome to the BigdataProgramming wiki!
-## *Lesson 3: Advanced MapReduce Algorithm*
+Advanced Map Reduce algorithms:
+## Advanced MapReduce Algorithm-MatrixMultiplication.
 
-Today, we have learned how to implement matrix multiplication algorithm using MapReduce. 
-We're writing a MapReduce java program for implementing matrix multiplication for 2 by 2 matrix(program is scalable to any dimension input ). 
-We're using a text file as the input of M, N matrices and using hashmaps for creating the key-value pairs.
+* After completion of basic word count algorithms we have moved on to advanced algorithms.
+* One such algorithm was to multiply matrices of any dimension.
+* Algorithm has been applied to emit (i,k) from mapper as keys and values contains matrix name index j and value of given matrix at specific index based on i,j and k.
+ 
+*  Java programs by the names Map.java, Reduce.java and MatrixMultiplication1.java
 
-Steps to follow:
-1. Creating a new project with the name ICP3.
-
-![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_ProjectStructure.PNG)
-
-2. Under the ICP3 project, we're creating three classes or java programs by the names Map.java, Reduce.java and MatrixMultiplication1.java
-
-Map.java
+* Map.java
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_Map.PNG)
 
 Reduce.java
@@ -21,10 +16,10 @@ Reduce.java
 MatrixMultiplication1.java
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_Code.PNG)
 
-3. Exporting the jar file from eclipse to desktop and creating an input text file with M, N matrices and copying the text file into HDFS and creating an output folder. Then importing the jar file into HDFS and executing map and reduce jobs. After successful execution of map and reduce jobs, it creates an output part file.
+* Create input file of form name,i,j,aij--->where aij corresponds to value at i,j.
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_HDFSOutput.PNG)
 
-4. Once we can get the output in HDFS, then we can see the input and output files in the HUE file browser.
+*  Hue can be used foe visulaization of data
 
 Input file:
 ![](https://github.com/Abilash7/BigDataProgramming/blob/master/ICP3/ICP3_input.PNG)
