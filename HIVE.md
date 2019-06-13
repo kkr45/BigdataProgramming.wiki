@@ -21,6 +21,6 @@ outputs:
 ![](https://github.com/kkr45/BigdataProgramming/blob/master/Icp4/bonus1.png)
 ![](https://github.com/kkr45/BigdataProgramming/blob/master/Icp4/bonus2.png)
 Conclusion:
-**Hive architecture has been understood**
-**Various intuitive hive queries have been run.**
-**Conclusions could be drown from queries based on data **
+* Hive architecture has been understood
+* Various intuitive hive queries have been run.
+* Conclusions could be drown from queries based on data 
