@@ -29,7 +29,8 @@ Explanation:
 * Our input is:
 ![](https://github.com/kkr45/BigdataProgramming/blob/master/Spark-ICP1/task2input.png)
 * Code snippet:
-![](https://github.com/kkr45/BigdataProgramming/blob/master/Spark-ICP1/l1t2.py)
+![](https://github.com/kkr45/BigdataProgramming/blob/master/Spark-ICP1/Screen%20Shot%202019-07-03%20at%204.46.04%20AM.png)
+![](https://github.com/kkr45/BigdataProgramming/blob/master/Spark-ICP1/Screen%20Shot%202019-07-03%20at%204.46.38%20AM.png)
 * First we are splitting the input by lines and then we are flatmapping-to remove tuple formatting and saving as tokens.
 * Then we are splitting the tokens by comma to format our data.
 * Now we are emitting year-month as key and value as given value.
