@@ -21,6 +21,10 @@ Why Spark Streaming?
 * This stream service is taken from the specified port in the word count code and then the wordcount is performed on the data recieved similar to log-worcount.
 * Output of wordcount:
 ![](https://github.com/kkr45/BigdataProgramming/blob/master/SparkIcp4/WordCountOutPut.png)
+## Bonus CharFreq:
+![](https://github.com/kkr45/BigdataProgramming/blob/master/SparkIcp4/Character-freq.png)
+## CharFreq Output:
+![](https://github.com/kkr45/BigdataProgramming/blob/master/SparkIcp4/charfreq-output.png)
 ### Conclusion:
 * Spark streaming is a great tool for streaming the data and the good thin is its completely open-source.
 * It supports many streaming sources like flume,kafka,twitter and many more.
